@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.navbar{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+.contaner{
+    background-image: url("./assets/bg1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 190px;
+}
+.div1{
+    max-width: 1400px;
+    margin: auto;
+}
+.Building{
+    width: 550px;
+    font-size: 72px;
+    font-weight: 600;
+}
+.img1{
+    display: block;
+    margin-left: auto;
+    position: relative;
+    left: 60px;
+}
+.divgrid{
+    display: grid;
+    grid-template-columns: repeat(3,292px);
+    grid-template-rows: repeat(1,197px);
+    margin-top: 20px;
+    justify-content: center;
+    gap: 70px;
+}
+.div2{
+    border: 1px solid #bdbfc5;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+}
+.section2{
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 0px;
+}
+.section3{
+    max-width: 1400px;
+    margin: auto;
+}
+.divbox{
+    width: fit-content;
+    background-color: #2947A9;
+    color: white;
+    padding: 50px 20px;
+    border-radius: 5px;
+    position: absolute;
+    top: 1070px;
+    left: 850px;
+}
+.btn{
+    background-color: white;
+    color: #2947A9;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 600;
+    font-size: 17px;
+}
+.div3{
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 0px;
+}
+.divgrid2{
+    display: grid;
+    grid-template-columns: repeat(3,270px);
+    grid-template-rows: repeat(2,180px);
+    justify-content: center;
+    gap: 70px;
+    margin-top: 30px;
+}
+.dibbox2{
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.section4{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 50px 0px;
+}
+.div4{
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.btn3{
+    background-color: #2947A9;
+    color: white;
+    padding: 10px 30px;
+}
+.section5{
+    background-image: url("./assets/bg2.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 70px 0px;
+    margin-bottom: 50px;
+}
+.div5{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    align-items: center;
+}
+.btn3{
+    background-color: transparent;
+    border: 1px solid white;
+    padding: 10px  ;
+    color: white;
+    font-size: 18px;
+}
+.span{
+    text-decoration: underline 1px;
+}
+.section6{
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px   0px;
+}
+.hrborder{
+    height: 28px;
+    width: 4px;
+    background-color: #2947A9;
+    border: none;
+}
+.divv{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.div6{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contaner1{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.div7{
+    display: grid;
+    grid-template-columns: repeat(2,380px);
+    grid-template-rows: repeat(2,315px);
+    gap: 40px;
+}
+.divvv{
+    background-color: #2947A9;
+    color: white;
+    padding: 10px;
+    margin-top: -4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.btn4{
+    background-color: #292E3D;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 100px;
+}
+.icon{
+    width: 26px;
+}
+.divcurcle{
+    width: 16px;
+    height: 16px;
+    background-color: blue;
+    border-radius: 50%;
+}
+.divcurcle1{
+    width: 16px;
+    height: 16px;
+    background-color: #F6F8F7;
+    border-radius: 50%;
+}
+.contaner3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.div8{
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px 0px;
+}
+.divinput{
+    width: 592px;
+    margin: auto;
+    margin-top: 40px;
+}
+.divinput1{
+    display: flex;
+    justify-content: space-between;
+}
+.textarea{
+    width: 96%;
+    height: 135px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border: 1px solid #E0E3EB;
+    outline: none;
+    padding: 10px;
+}
+.btn5{
+    background-color: #2947A9;
+    color: white;
+    padding: 13px 80px;
+    border: none;
+    margin: auto;
+    display: block;
+    margin-top: 20px;
+    font-size: 18px;
+}
